@@ -142,6 +142,11 @@ facts, and a concise account of search coverage. A find-authority response can b
 A draft review must put substantive errors and unverified material before style issues,
 with footnote numbers and exact find-strings. Distinguish “unsupported” from “false”.
 
+Call a source verified, checked or cross-referenced only if it was opened for this work and
+its text was read. If the official source refused access, do not list it as verified: name the
+source the text came from, and give the official link separately as "not opened". Do not
+support a qualification with a case that was not opened.
+
 Disclose inaccessible sources immediately where they affect the conclusion. Continue
 answerable parts without replacing missing source text with model memory. A citation
 may be identity-verified while its text or treatment remains unverified. The helper's
