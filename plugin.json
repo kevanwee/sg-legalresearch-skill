@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sg-legalresearch-skill",
+  "description": "Research Singapore law and verify authorities at the paragraph or provision relied on.",
+  "author": {
+    "name": "Kevan Wee"
+  },
+  "repository": "https://github.com/kevanwee/sg-legalresearch-skill",
+  "license": "MIT"
+}
