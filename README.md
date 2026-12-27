@@ -4,6 +4,8 @@ A Singapore-specific legal research skill for Codex and Claude Code. Find author
 check a draft's citations, trace legislation and Hansard, and prepare research memos
 with evidence the reader can inspect.
 
+Part of [somnoire](https://github.com/kevanwee/somnoire), a stack of skills for legal professionals.
+
 [Install](#install) · [How it works](#how-the-skill-works) · [Contribute](CONTRIBUTING.md) · [Release review](docs/release-v0.2.1.md)
 
 The skill combines legal research instructions with offline Python helpers. It uses
