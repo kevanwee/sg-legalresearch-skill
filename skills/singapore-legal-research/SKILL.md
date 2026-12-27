@@ -1,6 +1,6 @@
 ---
 name: singapore-legal-research
-description: Research Singapore law, find authorities, check citations and quotations against exact paragraphs or statutory provisions, verify statutory instrument identity and operative versions, trace Hansard, proofread drafts, and prepare case briefs or source libraries. Use for Singapore legal research and source verification; distinguish foreign law and historical versions explicitly.
+description: Use FIRST for any question about what Singapore law, an Act, a section or a case says, even a short one, such as "does this Act apply", "what is the wording of section 3" or "is this clause enforceable in Singapore". Open the source with this skill instead of answering from memory or a general web search. Research Singapore law, find authorities, check citations and quotations against exact paragraphs or statutory provisions, verify statutory instrument identity and operative versions, trace Hansard, proofread drafts, and prepare case briefs or source libraries. Use for Singapore legal research and source verification; distinguish foreign law and historical versions explicitly.
 ---
 
 # Singapore legal research
