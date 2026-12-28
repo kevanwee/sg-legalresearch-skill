@@ -118,6 +118,11 @@ also covers SAL publications, Singapore Law Watch and sector regulators. Search
 snippets and commentary help find material; the underlying source supplies evidence.
 Public judgment searches are not comprehensive citator checks.
 
+In Claude Code, installing this repository as a plugin also connects a browser, using Microsoft's
+[Playwright MCP](https://github.com/microsoft/playwright-mcp) as set out in [`.mcp.json`](.mcp.json).
+It needs Node.js 20 or later and Google Chrome, and can be turned off in `/mcp`. If you copy only the
+skill folder, connect a browser yourself.
+
 For live research, the skill first discovers and loads the available browser tools.
 An empty inventory from one tool triggers checks of other exposed integrations,
 including the installed-browser route through Windows computer use where available.
