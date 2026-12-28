@@ -120,8 +120,9 @@ change security settings, or request credentials merely to complete discovery.
 Reviewed on **20 October 2026** against the [SSO Terms of Use](https://sso.agc.gov.sg/Terms-of-Use),
 [SSO FAQ A3](https://sso.agc.gov.sg/FAQ), [SSO robots.txt](https://sso.agc.gov.sg/robots.txt) and the
 [eLitigation Terms of Use](https://www.elitigation.sg/_layouts/IELS/Home/eLitigation_Terms_of_Use.htm).
-The latest terms/FAQ review used search-indexed publisher text; direct web-reader
-opens returned HTTP 403. That review does not establish live provision access.
+That terms/FAQ review used search-indexed publisher text. On **28 December 2026** the
+Terms of Use and several provision views opened in an ordinary Playwright browser, and
+clause 13(d) read as described below. Web readers and `curl` returned HTTP 403.
 Recheck them when they matter. Use these retrieval routes, in order, falling back only
 when the one above is unavailable or fails. Complete [browser discovery](#browser-discovery)
 before concluding that route 1 is unavailable:

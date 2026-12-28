@@ -25,6 +25,9 @@ Apply publisher conditions before collecting source text. Under the maintainer p
 [access and retrieval conduct](references/sources-authority.md#access-and-retrieval-conduct),
 an agent may access the SSO provisions a question needs at any hour, at reading pace. The
 3 a.m. to 7 a.m. Singapore-time window covers bulk collection only; never stop or defer research for it.
+SSO refuses web readers and command-line downloads, so do not try them. If no browser is available,
+tell the user in the reply that connecting one, such as Claude in Chrome or the Playwright plugin,
+would let you read the official text. Do not install it yourself.
 If SSO cannot be used, continue with [independent statutory sources](references/statute-source-fallbacks.md),
 including eGazette, authorised LawNet access and version-labelled repository copies.
 Use an available web reader or authorised retrieval tool for those sources if no
